@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\C#\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4D2DBC-3A98-4025-AAFC-DB48AE7FBAA8}|\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2.csproj|c:\\users\\user\\desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\c#\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\file_for_the_function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4D2DBC-3A98-4025-AAFC-DB48AE7FBAA8}|\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2.csproj|solutionrelative:\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\file_for_the_function.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4D2DBC-3A98-4025-AAFC-DB48AE7FBAA8}|\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2.csproj|c:\\users\\user\\desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\c#\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code_recover.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6A4D2DBC-3A98-4025-AAFC-DB48AE7FBAA8}|\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2.csproj|solutionrelative:\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code_recover.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4D2DBC-3A98-4025-AAFC-DB48AE7FBAA8}|\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2.csproj|c:\\users\\user\\desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\c#\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6A4D2DBC-3A98-4025-AAFC-DB48AE7FBAA8}|\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2.csproj|solutionrelative:\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4D2DBC-3A98-4025-AAFC-DB48AE7FBAA8}|\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2.csproj|c:\\users\\user\\desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\c#\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\main_file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4D2DBC-3A98-4025-AAFC-DB48AE7FBAA8}|\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2.csproj|solutionrelative:\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\main_file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A4D2DBC-3A98-4025-AAFC-DB48AE7FBAA8}|\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2.csproj|c:\\users\\user\\desktop\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\c#\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A4D2DBC-3A98-4025-AAFC-DB48AE7FBAA8}|\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2.csproj|solutionrelative:\u0438\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main_file.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\C#\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\main_file.cs",
+              "RelativeDocumentMoniker": "\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\main_file.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\C#\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\main_file.cs",
+              "RelativeToolTip": "\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\main_file.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T17:31:04.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "file_for_the_function.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\C#\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\file_for_the_function.cs",
+              "RelativeDocumentMoniker": "\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\file_for_the_function.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\C#\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\file_for_the_function.cs",
+              "RelativeToolTip": "\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\file_for_the_function.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T17:31:29.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "hash_code.txt",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\C#\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code.txt",
+              "RelativeDocumentMoniker": "\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code.txt",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\C#\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code.txt",
+              "RelativeToolTip": "\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-21T17:31:52.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "hash_code_recover.txt",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\C#\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code_recover.txt",
+              "RelativeDocumentMoniker": "\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code_recover.txt",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\C#\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code_recover.txt",
+              "RelativeToolTip": "\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\hash_code_recover.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-23T12:33:22.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\C#\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\Program.cs",
+              "RelativeDocumentMoniker": "\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B, \u043B\u0438\u0447\u043D\u043E\u0435\\C#\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\Program.cs",
+              "RelativeToolTip": "\u0418\u0442\u043E\u0433\u043E\u0432\u044B\u0439 \u043F\u0440\u043E\u0435\u043A\u0442 2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T17:30:11.896Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
